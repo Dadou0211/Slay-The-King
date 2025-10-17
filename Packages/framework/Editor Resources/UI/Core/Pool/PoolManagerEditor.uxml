@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="Current Pooled Objects" name="title" style="-unity-text-align: upper-center; -unity-font-style: bold; border-bottom-color: rgb(164, 164, 164); border-top-color: rgb(164, 164, 164); border-top-width: 2px; border-bottom-width: 2px;" />
+    <ui:ScrollView scroll-deceleration-rate="0,135" elasticity="0,1" name="list-of-objects">
+        <ui:VisualElement style="flex-direction: row;">
+            <ui:Label text="Label" display-tooltip-when-elided="true" style="flex-basis: 25%; -unity-text-align: upper-center;" />
+            <ui:Label text="Label" display-tooltip-when-elided="true" style="flex-basis: 25%; -unity-text-align: upper-center; white-space: normal;" />
+            <ui:Label text="Label" display-tooltip-when-elided="true" style="flex-basis: 25%; -unity-text-align: upper-center;" />
+            <ui:Label text="Label" display-tooltip-when-elided="true" style="flex-basis: 25%; -unity-text-align: upper-center;" />
+        </ui:VisualElement>
+    </ui:ScrollView>
+</ui:UXML>
